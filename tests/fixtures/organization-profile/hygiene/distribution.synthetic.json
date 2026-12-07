@@ -1,0 +1,93 @@
+{
+  "capabilities": [
+    {
+      "artifact": {
+        "revision": "1.0.0",
+        "sha256": "d55ae7d18eb66072666ba76994bf4e4a3985bbe55eff8f75e11c46cb8b051f06",
+        "type": "schema",
+        "uri": "https://example.invalid/fixture/artifact.json",
+        "visibility": "public"
+      },
+      "assurance": {
+        "checksum": "unavailable",
+        "provenance": "unavailable",
+        "sbom": "unavailable",
+        "signature": "unavailable"
+      },
+      "assurance_evidence": [],
+      "availability": "available",
+      "contracts": [
+        {
+          "id": "synthetic.example-contract/v1",
+          "version": "1.0.0"
+        }
+      ],
+      "id": "repository-foundation",
+      "lifecycle": "supported",
+      "migration": "Review the owner plan and previous state before applying; fixture only.",
+      "native_id": "example/foundation@1.0.0",
+      "producer": {
+        "name": "example-producer/foundation",
+        "provider": "github"
+      },
+      "profiles": [
+        "minimal"
+      ],
+      "replacement": null,
+      "required": true,
+      "requires": [],
+      "rollback": "Use the owner rollback and retain later consumer edits; fixture only.",
+      "supported_overrides": [
+        {
+          "allowed_values": [
+            true
+          ],
+          "key": "observe-only"
+        }
+      ]
+    },
+    {
+      "artifact": {
+        "revision": "7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139",
+        "sha256": "8155daef3e1fd818fb12375bb9b23a85f634cd0a756384800fea0a6892a71cae",
+        "type": "source-contract",
+        "uri": "https://raw.githubusercontent.com/egohygiene/aether/7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139/dist/skills/create-decisions-document/distribution-manifest.v1.json",
+        "visibility": "public"
+      },
+      "assurance": {
+        "checksum": "unknown",
+        "provenance": "unknown",
+        "sbom": "unavailable",
+        "signature": "unavailable"
+      },
+      "assurance_evidence": [],
+      "availability": "unavailable",
+      "contracts": [
+        {
+          "id": "skill/create-decisions-document",
+          "version": "2.1.0"
+        }
+      ],
+      "id": "aether-agents",
+      "lifecycle": "supported",
+      "migration": "Review a successor immutable producer input and native compatibility evidence before changing this source-preview selection; no automatic adoption.",
+      "native_id": "skill/create-decisions-document",
+      "producer": {
+        "name": "egohygiene/aether",
+        "provider": "github"
+      },
+      "profiles": [],
+      "replacement": null,
+      "required": false,
+      "requires": [],
+      "rollback": "Retain the previous profile and distribution digests plus each owner recovery target; source declaration rollback does not overwrite repository-owned files.",
+      "supported_overrides": []
+    }
+  ],
+  "id": "example.foundation",
+  "lifecycle": "source-preview",
+  "migration": "Review both profile and distribution changes with owner qualification.",
+  "rollback": "Restore both previous bindings through each owner rollback; retain evidence and later edits.",
+  "schema_version": "egohygiene.foundation-distribution/v1",
+  "version": "1.0.0-alpha.1"
+}

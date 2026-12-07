@@ -1,0 +1,33 @@
+{
+  "changed_paths": [],
+  "contract_version": "1.0.0",
+  "disposition": "not-affected",
+  "evidence": [
+    {
+      "kind": "check",
+      "reference": "docs/work/77/organization-profile-20261207/qualification.json"
+    },
+    {
+      "kind": "work",
+      "reference": "https://github.com/egohygiene/aether/issues/77"
+    }
+  ],
+  "intent_change": false,
+  "materiality": "non-material",
+  "organization_signals": [],
+  "proposed_changes": [],
+  "reason": "This is bounded source preparation within the existing authoring/release strategy. AET-Q01 corpus remains established; AET-Q05 actual release/downstream consumption remains planned and unqualified. No horizon, priority or accepted intent changes.",
+  "repository": "egohygiene/aether",
+  "roadmap": {
+    "availability": "current",
+    "path": "ROADMAP.md",
+    "revision": "7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139"
+  },
+  "role": "reader-writer",
+  "schema_version": "aether.roadmap-impact/v1",
+  "steps": [
+    "AET-Q01",
+    "AET-Q05"
+  ],
+  "visibility": "public"
+}
