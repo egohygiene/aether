@@ -10,6 +10,8 @@ This repository follows release-tag based versioning for install pinning and rel
 
 ## [Unreleased]
 
+- Add proposed consumer-owned organization AI profiles and deterministic offline source previews using existing provider adapters; release/private-canary acceptance remains gated.
+
 ### Added
 
 - Optional repository Exploration Note authoring contract, small editable template,

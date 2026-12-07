@@ -1,0 +1,120 @@
+{
+  "capabilities": [
+    {
+      "id": "architecture-context",
+      "overrides": [],
+      "profile": null,
+      "selection": "required"
+    },
+    {
+      "id": "repository-bootstrap",
+      "overrides": [],
+      "profile": null,
+      "selection": "optional"
+    },
+    {
+      "id": "community-health",
+      "overrides": [],
+      "profile": "universal",
+      "selection": "required"
+    },
+    {
+      "id": "aether-agents",
+      "overrides": [],
+      "profile": null,
+      "selection": "optional"
+    },
+    {
+      "id": "realm-devcontainer",
+      "overrides": [],
+      "profile": "base",
+      "selection": "optional"
+    },
+    {
+      "id": "relay-ci",
+      "overrides": [],
+      "profile": null,
+      "selection": "optional"
+    },
+    {
+      "id": "egolint-quality",
+      "overrides": [],
+      "profile": null,
+      "selection": "optional"
+    },
+    {
+      "id": "identity-cli",
+      "overrides": [],
+      "profile": null,
+      "selection": "optional"
+    }
+  ],
+  "capability_defaults": [
+    "architecture-context",
+    "repository-bootstrap",
+    "community-health",
+    "aether-agents",
+    "realm-devcontainer",
+    "relay-ci",
+    "egolint-quality",
+    "identity-cli"
+  ],
+  "control_repository": {
+    "name": "egohygiene/.github",
+    "provider": "github"
+  },
+  "display_name": "Ego Hygiene (real producer source-preview candidate; no adoption)",
+  "distribution": {
+    "id": "egohygiene.foundation-source",
+    "sha256": "ad1dc880eadf1ca14c691d95134174c47805a405514c98d8968c8e370dcc2ae4",
+    "version": "1.0.0-alpha.1"
+  },
+  "exceptions": [],
+  "id": "egohygiene",
+  "kind": "Organization",
+  "policy_selections": [
+    {
+      "artifact": {
+        "revision": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+        "sha256": "9d183d8b0c70573adcd17bbd77fa15a42e2c3142c9a5869c73e3e436d1d07063",
+        "type": "source-contract",
+        "uri": "https://raw.githubusercontent.com/egohygiene/hygiene/e296539a8891ba75ebe3f9816fb7aec5c7c1fc21/catalog/repository-context.json",
+        "visibility": "public"
+      },
+      "capability_id": "architecture-context",
+      "contract": {
+        "id": "egohygiene.repository-context/v2",
+        "version": "2.0.0"
+      }
+    }
+  ],
+  "privacy": {
+    "private_knowledge": "consumer-owned",
+    "publication": "deny",
+    "visibility": "public"
+  },
+  "provider": {
+    "kind": "Organization",
+    "login": "egohygiene",
+    "provider": "github"
+  },
+  "repository_catalog": {
+    "revision": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+    "sha256": "9bac787932d0b015a4d640510e488da3c0e24c9bbe8ccdf33f9f56b36ef1bd5c",
+    "type": "catalog",
+    "uri": "https://raw.githubusercontent.com/egohygiene/hygiene/e296539a8891ba75ebe3f9816fb7aec5c7c1fc21/catalog/repositories.yaml",
+    "visibility": "public"
+  },
+  "repository_selections": [
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/empathy",
+        "provider": "github"
+      }
+    }
+  ],
+  "schema_version": "egohygiene.organization-consumer/v1",
+  "version": "1.0.0-alpha.1"
+}
