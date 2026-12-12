@@ -1,0 +1,240 @@
+{
+  "$schema": "../../../catalog/schemas/aether.organization-ai-profile.v1alpha1.schema.json",
+  "aether": {
+    "agents": [
+      {
+        "id": "auditor",
+        "sha256": "5b460370cc9286ac9d34d306a8e135804a06cb50dbf66dbbc56a3dbc9c34715d",
+        "version": "1.4.0"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "skill/audit-repository",
+        "sha256": "8747e3ebd483289253f9b882cac0db6e018a42dfdfa58d25417dc382f5525caf",
+        "version": "1.2.2"
+      },
+      {
+        "id": "skill/create-decisions-document",
+        "sha256": "fd148c4f9475928c2182e2f2cd68b54625cbcd8e692da48aab6c27784b8113d0",
+        "version": "2.1.0"
+      },
+      {
+        "id": "skill/execute-issue-checkpoint",
+        "sha256": "1cf66a787811c2e9717e1a31aaf00f5bc67b01030abe7c315d6d305f9a83c0a1",
+        "version": "1.0.0"
+      },
+      {
+        "id": "skill/github-issue-authoring",
+        "sha256": "25b8b9d4340db138f142a8d1670a178749332bb93fd03ac903c0bdd442123a63",
+        "version": "1.2.0"
+      },
+      {
+        "id": "skill/maintain-repository-continuity",
+        "sha256": "be69550f2be03b68d210426d2e411f0e10134d788b8b4869f3bc200f2a727835",
+        "version": "1.2.0"
+      },
+      {
+        "id": "skill/reconcile-roadmap-impact",
+        "sha256": "bc2ad776e37825c816a76e9f7a875afaec3ab8366485d5ceb783067c4a8775f6",
+        "version": "1.0.0"
+      },
+      {
+        "id": "specification/architecture-architecture",
+        "sha256": "c5845d1cb1430df97861c3c8b3e4ab123896450a6024a4cb4c5707dfc26a73ed",
+        "version": "1.1.1"
+      },
+      {
+        "id": "specification/architecture-decisions",
+        "sha256": "a440365e8b5b57bb243b8373a90742781f48836e4dcac61b76e9685bc0badace",
+        "version": "3.1.0"
+      },
+      {
+        "id": "specification/architecture-document",
+        "sha256": "debbdf92c488ec3b682633aac0fa190f07415b9867eb6351bc04cb0de0f77d53",
+        "version": "2.1.1"
+      },
+      {
+        "id": "specification/architecture-epistemology",
+        "sha256": "76f3cfee66cb9ad14d4cf880cc4f6565bef4777056be7b9e9d62e9857a426deb",
+        "version": "2.0.0"
+      },
+      {
+        "id": "specification/architecture-foundations",
+        "sha256": "0147b9501db5ba7fc8aba890c854a5849a654c9924bd1cacee7812727cbdf7ab",
+        "version": "1.1.0"
+      },
+      {
+        "id": "specification/architecture-ontology",
+        "sha256": "65d9957b8a43bf0c11764fc63ea496ec01dd96e2dd41c0f813d38809a769ac39",
+        "version": "2.0.0"
+      },
+      {
+        "id": "specification/architecture-principles",
+        "sha256": "b2ef055e4db5fa5cac7a554659c34e5438f1a2b99e8eddd6116582f888e429ab",
+        "version": "2.0.0"
+      },
+      {
+        "id": "specification/architecture-purpose",
+        "sha256": "be80d5c48cbad892af779ae078f4d9fe074218a1c85926010ad707e193444aaa",
+        "version": "2.0.0"
+      },
+      {
+        "id": "specification/architecture-roadmap",
+        "sha256": "1834775bc451be9e0b836af4e1948a18b30f89ea1087e6de29921af5f68b7bf4",
+        "version": "1.1.0"
+      },
+      {
+        "id": "specification/architecture-system",
+        "sha256": "f6661d475b4aff892558c554515966ce6c2b67bc60b6d17fdfb8999a0c806204",
+        "version": "1.1.0"
+      },
+      {
+        "id": "specification/architecture-vision",
+        "sha256": "5fa677da1c3ed95bbab36e9c9f389914eee2946728febf1e0c07db453dc2a921",
+        "version": "2.0.0"
+      },
+      {
+        "id": "specification/auditor",
+        "sha256": "f9f4d56673cefac4233fad4d53c78d1ba0726201b7e097bb78f67a721b81e62f",
+        "version": "2.0.0"
+      },
+      {
+        "id": "specification/local-validation-evidence",
+        "sha256": "93030c557d264fd5ec6cf802bfdcd5ecc5965e62c1935cb1a82990af31745be5",
+        "version": "1.0.0"
+      },
+      {
+        "id": "specification/repository-audit-data",
+        "sha256": "83e8b0f6e3c0d96d1c7402b35cb6e2ef5ae2a0f86bd954e679fc55ba06d7a5bc",
+        "version": "1.0.2"
+      },
+      {
+        "id": "specification/repository-continuity",
+        "sha256": "362b7040a0c3dba3477d37edd641d3bf8fab9a447808d262c9576346eae93dae",
+        "version": "1.0.0"
+      },
+      {
+        "id": "specification/specfile",
+        "sha256": "7caded2b94704de3f9b16dccbb81692685972fc5426454bf2d9c9428ad1c9139",
+        "version": "2.0.1"
+      },
+      {
+        "id": "specification/worker-strategy",
+        "sha256": "62d17bc46a8446ea1fd78a54593b57b931ce12541977c9fd255e1048eb2b283a",
+        "version": "0.2.0"
+      }
+    ],
+    "catalog_sha256": "6bf49cc0fa39a2da6d68475a47ed64884a1d513ed5708e9b712c5239e7bb653d",
+    "input_tree_sha256": "3e7f780b112f2e9dc32f46be001d5ddf82e6e029d8e1ebc7e876f95cee92343d",
+    "projection_manifest_sha256": "516eac0e2071033caaa022202ed3e4b6f691bf5dd25798be7fe2eca26ac105e7",
+    "source_revision": "7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139"
+  },
+  "authority": {
+    "external": false,
+    "plan": true,
+    "publish": false,
+    "read": true,
+    "write": false
+  },
+  "capability_id": "aether-agents",
+  "consumer_id": "example.personal",
+  "contexts": [
+    {
+      "artifact": {
+        "revision": "1.0.0",
+        "sha256": "8a6fdde5eda83f0f96888b9fe2eeaf07756aabf640171c9b75b14801b7ef6ebd",
+        "type": "context-pack",
+        "uri": "urn:sha256:8a6fdde5eda83f0f96888b9fe2eeaf07756aabf640171c9b75b14801b7ef6ebd",
+        "visibility": "public"
+      },
+      "role": "mission"
+    }
+  ],
+  "hygiene": {
+    "distribution": {
+      "id": "example.foundation",
+      "sha256": "75fbd3ad6d60d0663692b2967edba44e81add0876a9323f1a925838e8f2b185b",
+      "version": "1.0.0-alpha.1"
+    },
+    "profile": {
+      "id": "example.personal",
+      "sha256": "dc0662ac1e8daf2483555f890986a99bad79915544e363c086f06146433a5dc7",
+      "version": "1.0.0-alpha.1"
+    },
+    "state_sha256": "b04c71763e63994e4017898f069575f5687e96aecad839efd963beb8b3939b1d"
+  },
+  "id": "example.personal.ai",
+  "migration": {
+    "previous_profile_sha256": null,
+    "rollback": "restore-reviewed-profile-and-managed-projections",
+    "strategy": "reviewed-reprojection"
+  },
+  "privacy": {
+    "publication": "deny",
+    "visibility": "public"
+  },
+  "providers": [
+    {
+      "id": "claude-code",
+      "required_features": [
+        "prompt",
+        "tools"
+      ]
+    },
+    {
+      "id": "opencode",
+      "required_features": [
+        "prompt",
+        "tool-permissions"
+      ]
+    },
+    {
+      "id": "codex-compatible",
+      "required_features": [
+        "repository-instructions"
+      ]
+    }
+  ],
+  "repositories": [
+    {
+      "contexts": [
+        {
+          "artifact": {
+            "revision": "1.0.0",
+            "sha256": "cbda66c8aa86c6dab8538d1366625ab4e89535ebeb267edfb880c9a8e81069c7",
+            "type": "context-pack",
+            "uri": "urn:sha256:cbda66c8aa86c6dab8538d1366625ab4e89535ebeb267edfb880c9a8e81069c7",
+            "visibility": "public"
+          },
+          "role": "repository"
+        }
+      ],
+      "deny_actions": [
+        "write",
+        "publish",
+        "external"
+      ],
+      "name": "example-person/.github",
+      "remove_tools": [
+        "edit",
+        "execute",
+        "web"
+      ]
+    }
+  ],
+  "repository_resolution": "explicit-hygiene-selection-only",
+  "runtime_slots": [
+    {
+      "id": "optional-private-knowledge",
+      "kind": "knowledge-pack"
+    }
+  ],
+  "schema_version": "aether.organization-ai-profile/v1alpha1",
+  "status": "proposed",
+  "tool_ceiling": [
+    "read",
+    "search"
+  ],
+  "version": "1.0.0-alpha.1"
+}

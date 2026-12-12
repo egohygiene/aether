@@ -1,0 +1,41 @@
+{
+  "distribution": {
+    "id": "example.foundation",
+    "sha256": "75fbd3ad6d60d0663692b2967edba44e81add0876a9323f1a925838e8f2b185b",
+    "version": "1.0.0-alpha.1"
+  },
+  "evidence": [],
+  "generated": true,
+  "profile": {
+    "id": "example.consumer",
+    "sha256": "b76821c7160663763a02e4baa475f334274e889a8abe56946176e3954a01119b",
+    "version": "1.0.0-alpha.1"
+  },
+  "repositories": [
+    {
+      "capabilities": [
+        {
+          "artifact_sha256": "d55ae7d18eb66072666ba76994bf4e4a3985bbe55eff8f75e11c46cb8b051f06",
+          "evidence": [],
+          "id": "repository-foundation",
+          "status": "planned"
+        },
+        {
+          "artifact_sha256": "8155daef3e1fd818fb12375bb9b23a85f634cd0a756384800fea0a6892a71cae",
+          "evidence": [],
+          "id": "aether-agents",
+          "status": "planned"
+        }
+      ],
+      "exceptions": [],
+      "native_state": [],
+      "ownership": [],
+      "repository": {
+        "name": "example-consumer/.github",
+        "provider": "github"
+      }
+    }
+  ],
+  "rollback": null,
+  "schema_version": "egohygiene.organization-resolved-state/v1"
+}

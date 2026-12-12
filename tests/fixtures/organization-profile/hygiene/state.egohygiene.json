@@ -1,0 +1,77 @@
+{
+  "distribution": {
+    "id": "egohygiene.foundation-source",
+    "sha256": "ad1dc880eadf1ca14c691d95134174c47805a405514c98d8968c8e370dcc2ae4",
+    "version": "1.0.0-alpha.1"
+  },
+  "evidence": [],
+  "generated": true,
+  "profile": {
+    "id": "egohygiene",
+    "sha256": "e1ae6c48155dca303da3db82b08334abc389f6fcdc1c41d7833648dea459e04a",
+    "version": "1.0.0-alpha.1"
+  },
+  "repositories": [
+    {
+      "capabilities": [
+        {
+          "artifact_sha256": "9d183d8b0c70573adcd17bbd77fa15a42e2c3142c9a5869c73e3e436d1d07063",
+          "evidence": [],
+          "id": "architecture-context",
+          "status": "planned"
+        },
+        {
+          "artifact_sha256": "863c26946a633e1c8e2e782006e16185d5ca417c5df4cfb58a9fd549f9790cf1",
+          "evidence": [],
+          "id": "repository-bootstrap",
+          "status": "planned"
+        },
+        {
+          "artifact_sha256": "b9d7388be197f52757b5f6b82e0b1261c55ce9a194604d41a884f41266bc8f81",
+          "evidence": [],
+          "id": "community-health",
+          "status": "planned"
+        },
+        {
+          "artifact_sha256": "8155daef3e1fd818fb12375bb9b23a85f634cd0a756384800fea0a6892a71cae",
+          "evidence": [],
+          "id": "aether-agents",
+          "status": "planned"
+        },
+        {
+          "artifact_sha256": "77a6ad9b5f13aaeece62c89bdfe9750637d1b15dd8682bd4d25a000dd34d77bf",
+          "evidence": [],
+          "id": "realm-devcontainer",
+          "status": "planned"
+        },
+        {
+          "artifact_sha256": "b7a55a65b88c44b05313a59a6edf4a3197771da3cbd178dc458216ef1fb566df",
+          "evidence": [],
+          "id": "relay-ci",
+          "status": "planned"
+        },
+        {
+          "artifact_sha256": "c4a9bb056526d0176428b47167fd5b4b29ad1803ef1f53b223c43adf4b186528",
+          "evidence": [],
+          "id": "egolint-quality",
+          "status": "planned"
+        },
+        {
+          "artifact_sha256": "f8a961790b959fc683b215729c20c743399c7b1d4d8aadf8b1a30e8c3663532a",
+          "evidence": [],
+          "id": "identity-cli",
+          "status": "planned"
+        }
+      ],
+      "exceptions": [],
+      "native_state": [],
+      "ownership": [],
+      "repository": {
+        "name": "egohygiene/empathy",
+        "provider": "github"
+      }
+    }
+  ],
+  "rollback": null,
+  "schema_version": "egohygiene.organization-resolved-state/v1"
+}

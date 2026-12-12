@@ -1,0 +1,63 @@
+{
+  "capabilities": [
+    {
+      "id": "repository-foundation",
+      "overrides": [],
+      "profile": "minimal",
+      "selection": "required"
+    },
+    {
+      "id": "aether-agents",
+      "overrides": [],
+      "profile": null,
+      "selection": "required"
+    }
+  ],
+  "capability_defaults": [
+    "repository-foundation",
+    "aether-agents"
+  ],
+  "control_repository": {
+    "name": "example-consumer/.github",
+    "provider": "github"
+  },
+  "display_name": "Synthetic external consumer",
+  "distribution": {
+    "id": "example.foundation",
+    "sha256": "75fbd3ad6d60d0663692b2967edba44e81add0876a9323f1a925838e8f2b185b",
+    "version": "1.0.0-alpha.1"
+  },
+  "exceptions": [],
+  "id": "example.consumer",
+  "kind": "Organization",
+  "policy_selections": [],
+  "privacy": {
+    "private_knowledge": "consumer-owned",
+    "publication": "deny",
+    "visibility": "public"
+  },
+  "provider": {
+    "kind": "Organization",
+    "login": "example-consumer",
+    "provider": "github"
+  },
+  "repository_catalog": {
+    "revision": "1.0.0",
+    "sha256": "d55ae7d18eb66072666ba76994bf4e4a3985bbe55eff8f75e11c46cb8b051f06",
+    "type": "catalog",
+    "uri": "https://example.invalid/fixture/artifact.json",
+    "visibility": "public"
+  },
+  "repository_selections": [
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "example-consumer/.github",
+        "provider": "github"
+      }
+    }
+  ],
+  "schema_version": "egohygiene.organization-consumer/v1",
+  "version": "1.0.0-alpha.1"
+}

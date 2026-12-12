@@ -1,0 +1,535 @@
+{
+  "$id": "aether.organization-ai-profile/v1alpha1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "aether": {
+      "additionalProperties": false,
+      "properties": {
+        "agents": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9._/-]{0,159}$",
+                "type": "string"
+              },
+              "sha256": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "version": {
+                "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[A-Za-z0-9.-]+)?$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "version",
+              "sha256"
+            ],
+            "type": "object"
+          },
+          "maxItems": 16,
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "artifacts": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9._/-]{0,159}$",
+                "type": "string"
+              },
+              "sha256": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "version": {
+                "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[A-Za-z0-9.-]+)?$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "version",
+              "sha256"
+            ],
+            "type": "object"
+          },
+          "maxItems": 128,
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "catalog_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "input_tree_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "projection_manifest_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "source_revision": {
+          "pattern": "^[0-9a-f]{40}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_revision",
+        "catalog_sha256",
+        "projection_manifest_sha256",
+        "agents",
+        "artifacts",
+        "input_tree_sha256"
+      ],
+      "type": "object"
+    },
+    "authority": {
+      "additionalProperties": false,
+      "properties": {
+        "external": {
+          "type": "boolean"
+        },
+        "plan": {
+          "type": "boolean"
+        },
+        "publish": {
+          "type": "boolean"
+        },
+        "read": {
+          "type": "boolean"
+        },
+        "write": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "read",
+        "plan",
+        "write",
+        "publish",
+        "external"
+      ],
+      "type": "object"
+    },
+    "capability_id": {
+      "pattern": "^[a-z][a-z0-9._/-]{0,159}$",
+      "type": "string"
+    },
+    "consumer_id": {
+      "pattern": "^[a-z][a-z0-9._/-]{0,159}$",
+      "type": "string"
+    },
+    "contexts": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "artifact": {
+            "additionalProperties": false,
+            "properties": {
+              "revision": {
+                "maxLength": 128,
+                "minLength": 1,
+                "type": "string"
+              },
+              "sha256": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "type": {
+                "enum": [
+                  "source-contract",
+                  "context-pack",
+                  "catalog",
+                  "report"
+                ]
+              },
+              "uri": {
+                "maxLength": 1024,
+                "minLength": 1,
+                "type": "string"
+              },
+              "visibility": {
+                "enum": [
+                  "public",
+                  "internal",
+                  "private"
+                ]
+              }
+            },
+            "required": [
+              "type",
+              "uri",
+              "revision",
+              "sha256",
+              "visibility"
+            ],
+            "type": "object"
+          },
+          "role": {
+            "enum": [
+              "mission",
+              "architecture",
+              "vocabulary",
+              "policy",
+              "repository",
+              "knowledge"
+            ]
+          }
+        },
+        "required": [
+          "role",
+          "artifact"
+        ],
+        "type": "object"
+      },
+      "maxItems": 16,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "hygiene": {
+      "additionalProperties": false,
+      "properties": {
+        "distribution": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9._/-]{0,159}$",
+              "type": "string"
+            },
+            "sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "version": {
+              "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[A-Za-z0-9.-]+)?$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "version",
+            "sha256"
+          ],
+          "type": "object"
+        },
+        "profile": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9._/-]{0,159}$",
+              "type": "string"
+            },
+            "sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "version": {
+              "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[A-Za-z0-9.-]+)?$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "version",
+            "sha256"
+          ],
+          "type": "object"
+        },
+        "state_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "profile",
+        "distribution",
+        "state_sha256"
+      ],
+      "type": "object"
+    },
+    "id": {
+      "pattern": "^[a-z][a-z0-9._/-]{0,159}$",
+      "type": "string"
+    },
+    "migration": {
+      "additionalProperties": false,
+      "properties": {
+        "previous_profile_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rollback": {
+          "const": "restore-reviewed-profile-and-managed-projections"
+        },
+        "strategy": {
+          "const": "reviewed-reprojection"
+        }
+      },
+      "required": [
+        "strategy",
+        "previous_profile_sha256",
+        "rollback"
+      ],
+      "type": "object"
+    },
+    "privacy": {
+      "additionalProperties": false,
+      "properties": {
+        "publication": {
+          "const": "deny"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "internal",
+            "private"
+          ]
+        }
+      },
+      "required": [
+        "visibility",
+        "publication"
+      ],
+      "type": "object"
+    },
+    "providers": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "pattern": "^[a-z][a-z0-9._/-]{0,159}$",
+            "type": "string"
+          },
+          "required_features": {
+            "items": {
+              "pattern": "^[a-z][a-z0-9._/-]{0,159}$",
+              "type": "string"
+            },
+            "maxItems": 16,
+            "type": "array",
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "required_features"
+        ],
+        "type": "object"
+      },
+      "maxItems": 8,
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "repositories": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "contexts": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "artifact": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "revision": {
+                      "maxLength": 128,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "sha256": {
+                      "pattern": "^[0-9a-f]{64}$",
+                      "type": "string"
+                    },
+                    "type": {
+                      "enum": [
+                        "source-contract",
+                        "context-pack",
+                        "catalog",
+                        "report"
+                      ]
+                    },
+                    "uri": {
+                      "maxLength": 1024,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "visibility": {
+                      "enum": [
+                        "public",
+                        "internal",
+                        "private"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "type",
+                    "uri",
+                    "revision",
+                    "sha256",
+                    "visibility"
+                  ],
+                  "type": "object"
+                },
+                "role": {
+                  "enum": [
+                    "mission",
+                    "architecture",
+                    "vocabulary",
+                    "policy",
+                    "repository",
+                    "knowledge"
+                  ]
+                }
+              },
+              "required": [
+                "role",
+                "artifact"
+              ],
+              "type": "object"
+            },
+            "maxItems": 8,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "deny_actions": {
+            "items": {
+              "enum": [
+                "read",
+                "plan",
+                "write",
+                "publish",
+                "external"
+              ]
+            },
+            "maxItems": 5,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "name": {
+            "maxLength": 201,
+            "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$",
+            "type": "string"
+          },
+          "remove_tools": {
+            "items": {
+              "enum": [
+                "read",
+                "search",
+                "edit",
+                "execute",
+                "web"
+              ]
+            },
+            "maxItems": 5,
+            "type": "array",
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "name",
+          "contexts",
+          "deny_actions",
+          "remove_tools"
+        ],
+        "type": "object"
+      },
+      "maxItems": 64,
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "repository_resolution": {
+      "const": "explicit-hygiene-selection-only"
+    },
+    "runtime_slots": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "pattern": "^[a-z][a-z0-9._/-]{0,159}$",
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "private-context",
+              "knowledge-pack"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "kind"
+        ],
+        "type": "object"
+      },
+      "maxItems": 8,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "schema_version": {
+      "const": "aether.organization-ai-profile/v1alpha1"
+    },
+    "status": {
+      "const": "proposed"
+    },
+    "tool_ceiling": {
+      "items": {
+        "enum": [
+          "read",
+          "search",
+          "edit",
+          "execute",
+          "web"
+        ]
+      },
+      "maxItems": 5,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "version": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[A-Za-z0-9.-]+)?$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "$schema",
+    "schema_version",
+    "id",
+    "version",
+    "status",
+    "consumer_id",
+    "hygiene",
+    "aether",
+    "repository_resolution",
+    "contexts",
+    "runtime_slots",
+    "authority",
+    "tool_ceiling",
+    "providers",
+    "repositories",
+    "privacy",
+    "migration",
+    "capability_id"
+  ],
+  "title": "Proposed source-preview organization AI profile",
+  "type": "object"
+}

@@ -328,3 +328,7 @@ installation, execution, first-party promotion, or external delivery.
 
 Use the external source review guide and review cadence document before
 selecting or updating an external artifact.
+
+### Portable organization AI source previews
+
+[Consumer organization AI profiles](docs/organization-ai-profiles.md) bind the proposed Hygiene consumer contracts to explicit canonical source selections and existing provider adapters. The offline preview renders review files without installing a release or loading private context; issue #77 retains its real release/private-canary acceptance.

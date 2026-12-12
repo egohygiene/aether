@@ -1,0 +1,6 @@
+{
+  "mission": "Build a personal field notebook",
+  "repository_classes": [
+    "personal-notes"
+  ]
+}

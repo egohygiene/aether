@@ -1,0 +1,322 @@
+{
+  "capabilities": [
+    {
+      "artifact": {
+        "revision": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+        "sha256": "9d183d8b0c70573adcd17bbd77fa15a42e2c3142c9a5869c73e3e436d1d07063",
+        "type": "source-contract",
+        "uri": "https://raw.githubusercontent.com/egohygiene/hygiene/e296539a8891ba75ebe3f9816fb7aec5c7c1fc21/catalog/repository-context.json",
+        "visibility": "public"
+      },
+      "assurance": {
+        "checksum": "unknown",
+        "provenance": "unknown",
+        "sbom": "unavailable",
+        "signature": "unavailable"
+      },
+      "assurance_evidence": [],
+      "availability": "unavailable",
+      "contracts": [
+        {
+          "id": "egohygiene.repository-context/v2",
+          "version": "2.0.0"
+        }
+      ],
+      "id": "architecture-context",
+      "lifecycle": "supported",
+      "migration": "Review a successor immutable producer input and native compatibility evidence before changing this source-preview selection; no automatic adoption.",
+      "native_id": "egohygiene.repository-context/v2",
+      "producer": {
+        "name": "egohygiene/hygiene",
+        "provider": "github"
+      },
+      "profiles": [],
+      "replacement": null,
+      "required": true,
+      "requires": [],
+      "rollback": "Retain the previous profile and distribution digests plus each owner recovery target; source declaration rollback does not overwrite repository-owned files.",
+      "supported_overrides": []
+    },
+    {
+      "artifact": {
+        "revision": "569262f64373e73a4caca766a244e0922d95fc0c",
+        "sha256": "863c26946a633e1c8e2e782006e16185d5ca417c5df4cfb58a9fd549f9790cf1",
+        "type": "source-contract",
+        "uri": "https://raw.githubusercontent.com/egohygiene/holon/569262f64373e73a4caca766a244e0922d95fc0c/schemas/foundation-manifest.v1.schema.json",
+        "visibility": "public"
+      },
+      "assurance": {
+        "checksum": "unknown",
+        "provenance": "unknown",
+        "sbom": "unavailable",
+        "signature": "unavailable"
+      },
+      "assurance_evidence": [],
+      "availability": "unavailable",
+      "contracts": [
+        {
+          "id": "https://egohygiene.io/schemas/holon/foundation-manifest.v1.schema.json",
+          "version": "1.0.0"
+        }
+      ],
+      "id": "repository-bootstrap",
+      "lifecycle": "supported",
+      "migration": "Review a successor immutable producer input and native compatibility evidence before changing this source-preview selection; no automatic adoption.",
+      "native_id": "https://egohygiene.io/schemas/holon/foundation-manifest.v1.schema.json",
+      "producer": {
+        "name": "egohygiene/holon",
+        "provider": "github"
+      },
+      "profiles": [],
+      "replacement": null,
+      "required": false,
+      "requires": [],
+      "rollback": "Retain the previous profile and distribution digests plus each owner recovery target; source declaration rollback does not overwrite repository-owned files.",
+      "supported_overrides": []
+    },
+    {
+      "artifact": {
+        "revision": "f86590fa101afcdbec8d56f337f91601a2ada905",
+        "sha256": "b9d7388be197f52757b5f6b82e0b1261c55ce9a194604d41a884f41266bc8f81",
+        "type": "source-contract",
+        "uri": "https://raw.githubusercontent.com/egohygiene/empathy/f86590fa101afcdbec8d56f337f91601a2ada905/foundation/catalog.json",
+        "visibility": "public"
+      },
+      "assurance": {
+        "checksum": "unknown",
+        "provenance": "unknown",
+        "sbom": "unavailable",
+        "signature": "unavailable"
+      },
+      "assurance_evidence": [],
+      "availability": "unavailable",
+      "contracts": [
+        {
+          "id": "empathy/repository-foundation",
+          "version": "3.0.0"
+        }
+      ],
+      "id": "community-health",
+      "lifecycle": "supported",
+      "migration": "Review a successor immutable producer input and native compatibility evidence before changing this source-preview selection; no automatic adoption.",
+      "native_id": "empathy/repository-foundation",
+      "producer": {
+        "name": "egohygiene/empathy",
+        "provider": "github"
+      },
+      "profiles": [
+        "universal",
+        "community-health",
+        "quality-baseline",
+        "risk-hardened",
+        "release-automated",
+        "documentation",
+        "agent-context",
+        "language-rust",
+        "language-node",
+        "language-python",
+        "product",
+        "publication",
+        "local-ci"
+      ],
+      "replacement": null,
+      "required": true,
+      "requires": [],
+      "rollback": "Retain the previous profile and distribution digests plus each owner recovery target; source declaration rollback does not overwrite repository-owned files.",
+      "supported_overrides": []
+    },
+    {
+      "artifact": {
+        "revision": "7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139",
+        "sha256": "8155daef3e1fd818fb12375bb9b23a85f634cd0a756384800fea0a6892a71cae",
+        "type": "source-contract",
+        "uri": "https://raw.githubusercontent.com/egohygiene/aether/7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139/dist/skills/create-decisions-document/distribution-manifest.v1.json",
+        "visibility": "public"
+      },
+      "assurance": {
+        "checksum": "unknown",
+        "provenance": "unknown",
+        "sbom": "unavailable",
+        "signature": "unavailable"
+      },
+      "assurance_evidence": [],
+      "availability": "unavailable",
+      "contracts": [
+        {
+          "id": "skill/create-decisions-document",
+          "version": "2.1.0"
+        }
+      ],
+      "id": "aether-agents",
+      "lifecycle": "supported",
+      "migration": "Review a successor immutable producer input and native compatibility evidence before changing this source-preview selection; no automatic adoption.",
+      "native_id": "skill/create-decisions-document",
+      "producer": {
+        "name": "egohygiene/aether",
+        "provider": "github"
+      },
+      "profiles": [],
+      "replacement": null,
+      "required": false,
+      "requires": [],
+      "rollback": "Retain the previous profile and distribution digests plus each owner recovery target; source declaration rollback does not overwrite repository-owned files.",
+      "supported_overrides": []
+    },
+    {
+      "artifact": {
+        "revision": "f23dd2307fbb7401b1834f47e9cd069b3e340f09",
+        "sha256": "77a6ad9b5f13aaeece62c89bdfe9750637d1b15dd8682bd4d25a000dd34d77bf",
+        "type": "source-contract",
+        "uri": "https://raw.githubusercontent.com/egohygiene/realm/f23dd2307fbb7401b1834f47e9cd069b3e340f09/profiles/base.profile.json",
+        "visibility": "public"
+      },
+      "assurance": {
+        "checksum": "unknown",
+        "provenance": "unknown",
+        "sbom": "unavailable",
+        "signature": "unavailable"
+      },
+      "assurance_evidence": [],
+      "availability": "unavailable",
+      "contracts": [
+        {
+          "id": "base",
+          "version": "1.0.0"
+        }
+      ],
+      "id": "realm-devcontainer",
+      "lifecycle": "supported",
+      "migration": "Review a successor immutable producer input and native compatibility evidence before changing this source-preview selection; no automatic adoption.",
+      "native_id": "base",
+      "producer": {
+        "name": "egohygiene/realm",
+        "provider": "github"
+      },
+      "profiles": [
+        "base"
+      ],
+      "replacement": null,
+      "required": false,
+      "requires": [],
+      "rollback": "Retain the previous profile and distribution digests plus each owner recovery target; source declaration rollback does not overwrite repository-owned files.",
+      "supported_overrides": []
+    },
+    {
+      "artifact": {
+        "revision": "047bb9909d00a480815afc312ea07edb8848e365",
+        "sha256": "b7a55a65b88c44b05313a59a6edf4a3197771da3cbd178dc458216ef1fb566df",
+        "type": "source-contract",
+        "uri": "https://raw.githubusercontent.com/egohygiene/relay/047bb9909d00a480815afc312ea07edb8848e365/catalog/repository-continuity-preflight.json",
+        "visibility": "public"
+      },
+      "assurance": {
+        "checksum": "unknown",
+        "provenance": "unknown",
+        "sbom": "unavailable",
+        "signature": "unavailable"
+      },
+      "assurance_evidence": [],
+      "availability": "unavailable",
+      "contracts": [
+        {
+          "id": "relay.repository-continuity-preflight-profile/v1",
+          "version": "1.0.0-alpha.1"
+        }
+      ],
+      "id": "relay-ci",
+      "lifecycle": "supported",
+      "migration": "Review a successor immutable producer input and native compatibility evidence before changing this source-preview selection; no automatic adoption.",
+      "native_id": "relay.repository-continuity-preflight-profile/v1",
+      "producer": {
+        "name": "egohygiene/relay",
+        "provider": "github"
+      },
+      "profiles": [],
+      "replacement": null,
+      "required": false,
+      "requires": [],
+      "rollback": "Retain the previous profile and distribution digests plus each owner recovery target; source declaration rollback does not overwrite repository-owned files.",
+      "supported_overrides": []
+    },
+    {
+      "artifact": {
+        "revision": "31aa222490c6849286cd1801c10f6b8b075698d8",
+        "sha256": "c4a9bb056526d0176428b47167fd5b4b29ad1803ef1f53b223c43adf4b186528",
+        "type": "source-contract",
+        "uri": "https://raw.githubusercontent.com/egohygiene/egolint/31aa222490c6849286cd1801c10f6b8b075698d8/.config/rules/repository-continuity.v1.toml",
+        "visibility": "public"
+      },
+      "assurance": {
+        "checksum": "unknown",
+        "provenance": "unknown",
+        "sbom": "unavailable",
+        "signature": "unavailable"
+      },
+      "assurance_evidence": [],
+      "availability": "unavailable",
+      "contracts": [
+        {
+          "id": "EGOLINT_REPOSITORY_CONTINUITY",
+          "version": "0.1.0-alpha.1"
+        }
+      ],
+      "id": "egolint-quality",
+      "lifecycle": "supported",
+      "migration": "Review a successor immutable producer input and native compatibility evidence before changing this source-preview selection; no automatic adoption.",
+      "native_id": "EGOLINT_REPOSITORY_CONTINUITY",
+      "producer": {
+        "name": "egohygiene/egolint",
+        "provider": "github"
+      },
+      "profiles": [],
+      "replacement": null,
+      "required": false,
+      "requires": [],
+      "rollback": "Retain the previous profile and distribution digests plus each owner recovery target; source declaration rollback does not overwrite repository-owned files.",
+      "supported_overrides": []
+    },
+    {
+      "artifact": {
+        "revision": "aaad8839104704cf57bfa846539b3b875421e03d",
+        "sha256": "f8a961790b959fc683b215729c20c743399c7b1d4d8aadf8b1a30e8c3663532a",
+        "type": "release",
+        "uri": "https://github.com/egohygiene/identity/releases/download/v1.0.0/identity-1.0.0-linux-x86_64-gnu.tar.gz",
+        "visibility": "public"
+      },
+      "assurance": {
+        "checksum": "unknown",
+        "provenance": "unknown",
+        "sbom": "unknown",
+        "signature": "unknown"
+      },
+      "assurance_evidence": [],
+      "availability": "available",
+      "contracts": [
+        {
+          "id": "identity",
+          "version": "1.0.0"
+        }
+      ],
+      "id": "identity-cli",
+      "lifecycle": "supported",
+      "migration": "This selects the actual v1.0.0 Linux x86_64 GNU CLI archive only. Qualify target runtime and required native behavior before adoption; do not substitute current main or infer current brand-kit package availability.",
+      "native_id": "identity",
+      "producer": {
+        "name": "egohygiene/identity",
+        "provider": "github"
+      },
+      "profiles": [],
+      "replacement": null,
+      "required": false,
+      "requires": [],
+      "rollback": "Restore the previous exact CLI artifact and consumer-owned source state through its reviewed native recovery procedure; no package or identity migration is performed here.",
+      "supported_overrides": []
+    }
+  ],
+  "id": "egohygiene.foundation-source",
+  "lifecycle": "source-preview",
+  "migration": "Proposed portable source-preview reference only. Each domain input remains separately owned and pinned. Native dependency resolution, artifact qualification and one reviewed canary are required before this becomes an executable platform distribution.",
+  "rollback": "Select a complete previous consumer-profile/distribution binding and native recovery evidence together. No current installation or native state is created by validating this reference.",
+  "schema_version": "egohygiene.foundation-distribution/v1",
+  "version": "1.0.0-alpha.1"
+}

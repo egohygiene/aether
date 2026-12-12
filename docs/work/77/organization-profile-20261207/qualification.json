@@ -1,0 +1,179 @@
+{
+  "assessment_as_of": "2026-12-07T00:00:00Z",
+  "cases": [
+    {
+      "adoption_authorized": false,
+      "byte_identical_repeat": true,
+      "consumer_fixture": "egohygiene",
+      "fresh_packet_readback": true,
+      "hygiene": {
+        "distribution": {
+          "id": "egohygiene.foundation-source",
+          "sha256": "ad1dc880eadf1ca14c691d95134174c47805a405514c98d8968c8e370dcc2ae4",
+          "version": "1.0.0-alpha.1"
+        },
+        "profile": {
+          "id": "egohygiene",
+          "sha256": "e1ae6c48155dca303da3db82b08334abc389f6fcdc1c41d7833648dea459e04a",
+          "version": "1.0.0-alpha.1"
+        },
+        "state_sha256": "978c196272cab4c2978d499c7834af7340ed351ff0866a18ef746f6e1914bc4e"
+      },
+      "input_sha256": {
+        "tests/fixtures/organization-profile/hygiene/consumer.egohygiene.json": "60ee0700b5ff5a72782b3f44d2c4647764da9937ce86a38b4fe7b75edc1d9b7e",
+        "tests/fixtures/organization-profile/hygiene/distribution.egohygiene.json": "727eddf945947601ed171409de5a9e312eeecaff8b9bb5d7f38b7e1906f960ec",
+        "tests/fixtures/organization-profile/hygiene/state.egohygiene.json": "2e65fc5d1abb39d0df6bed973d479c9e99eb259b5d503b9371adda549f91f629",
+        "tests/fixtures/organization-profile/profile.egohygiene.json": "86ac101d3bda7d1e769f7a037c1c4fcb52ee96b32ac0345879f5c15848815073"
+      },
+      "kind": "Organization",
+      "output_files": 5,
+      "outputs": {
+        "preview.v1alpha1.json": "c9da9ece9bbe68880c3e781c5316ca18b942aae61ea06e9e1d7422c32485d95d",
+        "repositories/0/claude-code/.claude/agents/auditor.md": "895e05563701ce2bd47ab52a45048ffa6775293cc6c4cc21a94d94cb9db7588a",
+        "repositories/0/claude-code/CLAUDE.md": "f8a645e91cbe530950333e8f59a966ad26516388c86b6ad4316373f89f9c7b2e",
+        "repositories/0/codex-compatible/AGENTS.md": "cb1db38f84e795fa5c50d1fa804fbca0da55d0d319eb819ecb8ca0cb76c1cb78",
+        "repositories/0/opencode/.opencode/agents/auditor.md": "5c66ad4c682ec810389638fddadcfb273d97106813aaacc2814c9d4bb0f10a2e"
+      },
+      "owner_diagnostics": [
+        "PF-NATIVE-QUALIFICATION-PENDING",
+        "PF-SOURCE-PREVIEW",
+        "PF-UNAVAILABLE"
+      ],
+      "permissions": "0700/0600",
+      "profile": {
+        "id": "egohygiene.ai",
+        "sha256": "3f9afac652b522900fae59de109dad1ef07289241d2c927c6d037098a083f8f1",
+        "version": "1.0.0-alpha.1"
+      },
+      "publication_authorized": false,
+      "release_admission": "not-qualified"
+    },
+    {
+      "adoption_authorized": false,
+      "byte_identical_repeat": true,
+      "consumer_fixture": "external",
+      "fresh_packet_readback": true,
+      "hygiene": {
+        "distribution": {
+          "id": "example.foundation",
+          "sha256": "75fbd3ad6d60d0663692b2967edba44e81add0876a9323f1a925838e8f2b185b",
+          "version": "1.0.0-alpha.1"
+        },
+        "profile": {
+          "id": "example.consumer",
+          "sha256": "b76821c7160663763a02e4baa475f334274e889a8abe56946176e3954a01119b",
+          "version": "1.0.0-alpha.1"
+        },
+        "state_sha256": "2ad0b538f25d7d422ad866946d244eae23cc0d9af3b1e1fc6b6519916cc06c95"
+      },
+      "input_sha256": {
+        "tests/fixtures/organization-profile/hygiene/consumer.external.json": "c10c3a5fd9e865227d90fe23972856b341e28daf9d5f5f468f0689a31f7ab065",
+        "tests/fixtures/organization-profile/hygiene/distribution.synthetic.json": "2bc280b16cac59d818c44280c67b70c99f78b6addfc351dd232dbb666d17bce3",
+        "tests/fixtures/organization-profile/hygiene/state.external.json": "aac87ed9516769fa4ab087fab2b5a227ea1e4d94cf2bd190898ec71720405398",
+        "tests/fixtures/organization-profile/profile.external.json": "1a01a912eb591b7617d3de2c14e27946b50d97e9b22051681b2a02c7ba3eb80e"
+      },
+      "kind": "Organization",
+      "output_files": 5,
+      "outputs": {
+        "preview.v1alpha1.json": "17d226509afb6997cca75db424010245714d1ad2056579aa15610fd572b67026",
+        "repositories/0/claude-code/.claude/agents/auditor.md": "7c0b7a8f22579d8ce4d92e9e677bb9e9cc9526a526da6bfb72847962d7ce16e9",
+        "repositories/0/claude-code/CLAUDE.md": "b6515ca0ef8278c4e04cc966c1e6192224e1327eb82892cfa44d4ddbdc68cd3d",
+        "repositories/0/codex-compatible/AGENTS.md": "918271040b930b0ea576f1c2888630ea11770a6f02abdc3f5a753c827770844a",
+        "repositories/0/opencode/.opencode/agents/auditor.md": "49635d2da6aaf2421f5a273f41308ecbf1d312cd46e688bca42e36765f1a2959"
+      },
+      "owner_diagnostics": [
+        "PF-NATIVE-QUALIFICATION-PENDING",
+        "PF-SOURCE-PREVIEW",
+        "PF-UNAVAILABLE"
+      ],
+      "permissions": "0700/0600",
+      "profile": {
+        "id": "example.consumer.ai",
+        "sha256": "de6d037b212d6a279af3f0793813d18208d5fdcffd494a48ece5b78018db5aad",
+        "version": "1.0.0-alpha.1"
+      },
+      "publication_authorized": false,
+      "release_admission": "not-qualified"
+    },
+    {
+      "adoption_authorized": false,
+      "byte_identical_repeat": true,
+      "consumer_fixture": "personal",
+      "fresh_packet_readback": true,
+      "hygiene": {
+        "distribution": {
+          "id": "example.foundation",
+          "sha256": "75fbd3ad6d60d0663692b2967edba44e81add0876a9323f1a925838e8f2b185b",
+          "version": "1.0.0-alpha.1"
+        },
+        "profile": {
+          "id": "example.personal",
+          "sha256": "dc0662ac1e8daf2483555f890986a99bad79915544e363c086f06146433a5dc7",
+          "version": "1.0.0-alpha.1"
+        },
+        "state_sha256": "b04c71763e63994e4017898f069575f5687e96aecad839efd963beb8b3939b1d"
+      },
+      "input_sha256": {
+        "tests/fixtures/organization-profile/hygiene/consumer.personal.json": "e3f0f9bf5c1da178852d59bbd87b98394da47358c0418ec4f24dc1ca62a7e9f0",
+        "tests/fixtures/organization-profile/hygiene/distribution.synthetic.json": "2bc280b16cac59d818c44280c67b70c99f78b6addfc351dd232dbb666d17bce3",
+        "tests/fixtures/organization-profile/hygiene/state.personal.json": "1996c124a897d757fda1ba461a97c15d613848262be10185dedd1020eea7b03f",
+        "tests/fixtures/organization-profile/profile.personal.json": "132db06638efafac3cb4c1aa29e0322f9283a849f4366575fc6d8db6bf09ea2f"
+      },
+      "kind": "User",
+      "output_files": 5,
+      "outputs": {
+        "preview.v1alpha1.json": "9f2a205c8bcf92195ca132c945ea3e33a733097e94631723abe284b8934bbbb9",
+        "repositories/0/claude-code/.claude/agents/auditor.md": "9193c54bb5e4294a4c693674da1a28152b955eddcfd538828a44d96d2c77c0de",
+        "repositories/0/claude-code/CLAUDE.md": "a4bede61b5b04474748a985bc943629fdfdca40202f88cd680710bbc61533d68",
+        "repositories/0/codex-compatible/AGENTS.md": "f47e500453e9d683db20fe9202ae9cc13adb77971486fda82a195c02435629e1",
+        "repositories/0/opencode/.opencode/agents/auditor.md": "2b470a766021f5c2dfa65e2d32540c3dcd0d83d386b2aca05392b51f3dbc164c"
+      },
+      "owner_diagnostics": [
+        "PF-NATIVE-QUALIFICATION-PENDING",
+        "PF-SOURCE-PREVIEW",
+        "PF-UNAVAILABLE"
+      ],
+      "permissions": "0700/0600",
+      "profile": {
+        "id": "example.personal.ai",
+        "sha256": "a9c90bd13ccbf7a3aa56f2dbba619edf9738195cc3dd349b9504a92f5a910378",
+        "version": "1.0.0-alpha.1"
+      },
+      "publication_authorized": false,
+      "release_admission": "not-qualified"
+    }
+  ],
+  "gates": [
+    "released-aether-artifact-admission",
+    "actual-provider-host-semantic-qualification",
+    "private-incompris-same-release-canary",
+    "supported-chatgpt-target-and-current-account-capability"
+  ],
+  "generator_sha256": "763f29a5c825aff3e9997321d53fa9635ee1b47df7a874cdce5e7ce89f50300b",
+  "hygiene_owner": {
+    "files": [
+      {
+        "path": "tools/portable_foundation.py",
+        "sha256": "ffad41ddd52e1cce65e61aa45505e83d238bf08e7aa85127877a79732657215a"
+      },
+      {
+        "path": "schemas/organization-consumer.v1alpha1.schema.json",
+        "sha256": "f5235e4ae85b57cc8ce2e3c60c223ef0dbacc5e550ab50dc46c1c2581f79eeea"
+      },
+      {
+        "path": "schemas/foundation-distribution.v1alpha1.schema.json",
+        "sha256": "945c96af121e1621ed94342f458c8ac856da02e0b7a94367544aea49cd7c0247"
+      },
+      {
+        "path": "schemas/organization-resolved-state.v1alpha1.schema.json",
+        "sha256": "6d0b3afc969652e640d00c2038a61f578681617ce0401bda952f03659352f129"
+      }
+    ],
+    "repository": "egohygiene/hygiene",
+    "revision": "567ec67757feb259a932a8967af75efc7c6ac681"
+  },
+  "private_consumer_inventory_or_context_read": false,
+  "schema_sha256": "d4d7893a2b150c6af920470109dbd376d671601bf5568318eb47c55cc36a1d00",
+  "scope": "Actual local offline source composition through existing native provider adapters and exact pinned Hygiene declaration evaluator; no provider/model/private canary/release execution.",
+  "source_base": "7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139"
+}

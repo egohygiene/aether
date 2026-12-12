@@ -1,0 +1,7 @@
+{
+  "mission": "Map orbital research",
+  "repository_classes": [
+    "research-library",
+    "field-log"
+  ]
+}
