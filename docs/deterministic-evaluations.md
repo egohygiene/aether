@@ -34,3 +34,5 @@ These commands run checks when invoked. Authored regression cases and a source
 merge alone do not establish that those checks executed or that a skill behaves
 correctly in a real task. Evaluation remains independent of release or provider
 publication authority.
+
+See the [offline worker projection study](research/ofs/README.md) for a proposed paired replay using these evidence boundaries.
