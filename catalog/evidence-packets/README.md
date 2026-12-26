@@ -46,3 +46,5 @@ python3 catalog/evidence-packets/validate.py \
 
 Admission to a real destination still requires external policy and session
 capability checks. A valid packet or projection never grants those capabilities.
+
+See the [offline MCP and Open Responses comparison](../../docs/research/protocol-boundary.md) for the transport limits and synthetic exchange.

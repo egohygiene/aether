@@ -167,6 +167,37 @@ class CrossAgentEvidenceTests(unittest.TestCase):
         redigest_packet(packet)
         self.assertEqual(validator.validate_packet(packet, None), [])
 
+    def test_read_only_exchange_does_not_authorize_a_packet(self) -> None:
+        exchange = load("transport-exchange.json")
+        mcp = exchange["mcp"]
+        response = exchange["responses"]
+        packet = load("legal-source-packet.json")
+        reference = packet["packet"]["id"]
+        self.assertEqual(mcp["request"]["id"], mcp["result"]["id"])
+        self.assertEqual(mcp["request"]["params"]["arguments"], {"id": reference})
+        self.assertEqual(mcp["result"]["result"]["content"][0]["text"], reference)
+        self.assertIn(reference, response["request"]["input"])
+        self.assertFalse(response["request"]["store"])
+        self.assertEqual(response["request"]["tools"], [])
+        output = response["resultExcerpt"]["output"][0]["content"][0]["text"]
+        self.assertEqual(output, reference)
+
+        for kind in ("mcp", "provider", "filesystem"):
+            with self.subTest(kind=kind):
+                projection = load(exchange["projection"])
+                projection["projection"].update(
+                    id=f"projection/offline-{kind}",
+                    adapter_kind=kind,
+                    adapter_id=f"example/offline-{kind}",
+                )
+                self.assertEqual(validator.validate_projection(projection, packet), [])
+                # The receiving session lost access between tool and response.
+                self.assertTrue(validator.admit_packet(
+                    packet, FIXTURES, "egohygiene/realm#25", {"egohygiene/hygiene#39"}, set()
+                ))
+                projection["packet_ref"]["digest"]["value"] = "0" * 64
+                self.assertTrue(validator.validate_projection(projection, packet))
+
     def test_admission_fails_closed_without_policy_and_capability_context(self) -> None:
         packet = load("legal-source-packet.json")
         errors = validator.admit_packet(packet, FIXTURES, None, set(), set())

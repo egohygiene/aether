@@ -1,0 +1,62 @@
+{
+  "mcp": {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "method": "tools/call",
+      "params": {
+        "name": "read_public_packet_ref",
+        "arguments": {
+          "id": "packet/synthetic-legal-source"
+        },
+        "_meta": {
+          "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+          "io.modelcontextprotocol/clientInfo": {
+            "name": "offline-probe",
+            "version": "1"
+          },
+          "io.modelcontextprotocol/clientCapabilities": {}
+        }
+      }
+    },
+    "result": {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "packet/synthetic-legal-source"
+          }
+        ],
+        "isError": false
+      }
+    }
+  },
+  "responses": {
+    "version": "2026-04-24",
+    "request": {
+      "model": "synthetic-unbound",
+      "input": "Repeat this evidence identifier only: packet/synthetic-legal-source",
+      "store": false,
+      "tools": []
+    },
+    "resultExcerpt": {
+      "status": "completed",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "packet/synthetic-legal-source",
+              "annotations": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "projection": "filesystem-projection.json"
+}
