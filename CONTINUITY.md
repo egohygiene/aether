@@ -7,18 +7,18 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-26T10:14:36Z'
+  updated_at: '2026-12-26T11:07:25Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Evaluate a traceable Open Factory Spec worker and one bounded replay.
+  purpose: Compare two optional protocol surfaces against existing public evidence admission.
   includes:
-  - Documented source pins, projection gaps, isolated schema controls and a comparison plan. AET-Q04
-    release criteria remain unchanged.
+  - Added a synthetic read and response fixture, tested permission loss and digest drift, and recorded
+    a filesystem fallback.
   excludes:
-  - No runtime, full skill closure, trial, human disposition or organizational approval.
+  - No live transport, installation or external model. No new dependency or approval.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -27,69 +27,64 @@ scope:
   - continuity-checkpoint
   canonical_sources:
   - ROADMAP.md
-  - docs/deterministic-evaluations.md
-  - docs/research/ofs/README.md
-  - docs/research/ofs/workers/checkpoint/worker.md
+  - docs/research/protocol-boundary.md
+  - catalog/evidence-packets/README.md
+  - tests/test_cross_agent_evidence.py
 work:
-  objective: Evaluate a traceable Open Factory Spec worker and one bounded replay.
+  objective: Compare two optional protocol surfaces against existing public evidence admission.
   success_conditions:
-  - Evaluate a traceable Open Factory Spec worker and one bounded replay.
-  - Documented source pins, projection gaps, isolated schema controls and a comparison plan. AET-Q04
-    release criteria remain unchanged.
+  - Compare two optional protocol surfaces against existing public evidence admission.
+  - Added a synthetic read and response fixture, tested permission loss and digest drift, and recorded
+    a filesystem fallback.
   active_issue:
     provider: github
-    id: egohygiene/aether#146
-    url: https://github.com/egohygiene/aether/issues/146
+    id: egohygiene/aether#138
+    url: https://github.com/egohygiene/aether/issues/138
   next:
     kind: action
     id: confirm-source-integration-and-reconcile-remaining-acceptance
-    description: Review source bindings and decide whether to select a separate offline projection
-      fixture.
+    description: Review the protocol and licensing boundaries before any separate runtime selection.
     readiness: ready
     references:
-    - https://github.com/egohygiene/aether/issues/146
+    - https://github.com/egohygiene/aether/issues/138
     depends_on: []
 state:
   base:
-    revision: 54d87704fd9f994b6750e3fc699fb9e5ed6fd419
+    revision: c834e312d098bef9491fe804849ecc26fe04cef2
     ref: refs/heads/main
-    verified_at: '2026-12-26T10:14:35Z'
+    verified_at: '2026-12-26T11:07:24Z'
   candidate:
-    branch: codex/followup-aether-dec26
+    branch: codex/overnight-aether-dec26
     revision: null
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-26T10:14:35Z'
-    default_branch_revision: 54d87704fd9f994b6750e3fc699fb9e5ed6fd419
+    observed_at: '2026-12-26T11:07:24Z'
+    default_branch_revision: c834e312d098bef9491fe804849ecc26fe04cef2
     issue_state: open
     pull_request_state: not-applicable
     notes: The issue is open on the verified default branch. This checkpoint precedes PR creation.
   parallel_changes: []
 review:
   status: partial
-  reviewed_at: '2026-12-26T10:14:36Z'
+  reviewed_at: '2026-12-26T11:07:25Z'
   reviewed_by: Codex
   evidence:
   - command: ./aether validate --catalog --format text
     notes: Zero diagnostics.
     outcome: passed
-    observed_at: '2026-12-26T10:14:36Z'
-  - command: ./aether eval run --skill execute-issue-checkpoint --mode deterministic --format json
-    notes: Nine declared cases passed.
+    observed_at: '2026-12-26T11:07:25Z'
+  - command: python3 -m unittest discover -s tests -p test_cross_agent_evidence.py
+    notes: Twelve tests passed.
     outcome: passed
-    observed_at: '2026-12-26T10:14:36Z'
-  - command: JSON Schema 2020-12 validation of the worker against OFS v0.1
-    notes: Pinned source hashes matched. Unknown property rejected.
+    observed_at: '2026-12-26T11:07:25Z'
+  - command: validate_receipt.py against AET-Q04
+    notes: Roadmap impact receipt validated.
     outcome: passed
-    observed_at: '2026-12-26T10:14:36Z'
-  - command: validate_receipt.py with the AET-Q04 assessment
-    notes: Reviewed against unchanged roadmap.
-    outcome: passed
-    observed_at: '2026-12-26T10:14:36Z'
+    observed_at: '2026-12-26T11:07:25Z'
   environment_limitations:
-  - No runtime, full skill closure, trial, human disposition or organizational approval.
+  - No live transport, installation or external model. No new dependency or approval.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -117,27 +112,27 @@ Read the canonical sources and owner issues below. Recheck main, open PRs and af
 
 ## Current objective and success conditions
 
-Evaluate a traceable Open Factory Spec worker and one bounded replay.
+Compare two optional protocol surfaces against existing public evidence admission.
 
 ## State snapshot
 
-At 2026-12-26T10:14:35Z, verified comparison base was 54d87704fd9f994b6750e3fc699fb9e5ed6fd419. This source candidate is prepared against that base; the containing revision remains intentionally null. The issue is open on the verified default branch. This checkpoint precedes PR creation.
+At 2026-12-26T11:07:24Z, verified comparison base was c834e312d098bef9491fe804849ecc26fe04cef2. This source candidate is prepared against that base; the containing revision remains intentionally null. The issue is open on the verified default branch. This checkpoint precedes PR creation.
 
 ## Completed and material changes
 
-Documented source pins, projection gaps, isolated schema controls and a comparison plan. AET-Q04 release criteria remain unchanged.
+Added a synthetic read and response fixture, tested permission loss and digest drift, and recorded a filesystem fallback.
 
 ## Validation and review evidence
 
-./aether validate --catalog --format text — Zero diagnostics. ./aether eval run --skill execute-issue-checkpoint --mode deterministic --format json — Nine declared cases passed. JSON Schema 2020-12 validation of the worker against OFS v0.1 — Pinned source hashes matched. Unknown property rejected. validate_receipt.py with the AET-Q04 assessment — Reviewed against unchanged roadmap.
+./aether validate --catalog --format text — Zero diagnostics. python3 -m unittest discover -s tests -p test_cross_agent_evidence.py — Twelve tests passed. validate_receipt.py against AET-Q04 — Roadmap impact receipt validated.
 
 ## Blockers, risks, unknowns, and deferred work
 
-No runtime, full skill closure, trial, human disposition or organizational approval.
+No live transport, installation or external model. No new dependency or approval.
 
 ## Next dependency-ready work
 
-Review source bindings and decide whether to select a separate offline projection fixture.
+Review the protocol and licensing boundaries before any separate runtime selection.
 
 ## Parallel changes and reconciliation
 
@@ -153,4 +148,4 @@ After domain checks, refresh the handoff in the same bounded change. Verify the 
 
 ## Compaction and supersession
 
-Git, the owner issues and canonical receipts retain detailed history. Replace this snapshot at the next authorized change. ADR not required: this records research without changing organization policy, architecture or approval authority.
+Git, the owner issues and canonical receipts retain detailed history. Replace this snapshot at the next authorized change. This draft records a proposal only. Existing policy and approval authority remain unchanged.
